@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プライバシーポリシー / Privacy Policy — かきかき (draw-draw)</title>
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --card: #ffffff;
+      --text: #212121;
+      --muted: #5f5a54;
+      --border: #e6dfd5;
+      --accent: #8d5b34;
+      --accent-soft: #f4ece3;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1c1917;
+        --card: #262220;
+        --text: #f5f2ed;
+        --muted: #b8afa6;
+        --border: #3d3631;
+        --accent: #d4a373;
+        --accent-soft: #352d27;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", "Noto Sans TC", "Noto Sans KR", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .lang-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .lang-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .lang-btn:hover {
+      border-color: var(--accent);
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+      font-weight: 600;
+    }
+    @media (prefers-color-scheme: dark) {
+      .lang-btn.active {
+        color: #1c1917;
+      }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 24px;
+      line-height: 1.35;
+    }
+    .subtitle {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    h2 {
+      margin: 28px 0 8px;
+      font-size: 17px;
+      padding-left: 10px;
+      border-left: 4px solid var(--accent);
+    }
+    p, li {
+      font-size: 15px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .meta {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 14px;
+    }
+    a {
+      color: var(--accent);
+    }
+    .policy-section {
+      display: none;
+    }
+    .policy-section.active {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="lang-nav" aria-label="Language selector">
+      <button class="lang-btn" data-lang="ja">日本語</button>
+      <button class="lang-btn" data-lang="en">English</button>
+      <button class="lang-btn" data-lang="zh-Hant">繁體中文</button>
+      <button class="lang-btn" data-lang="ko">한국어</button>
+      <button class="lang-btn" data-lang="de">Deutsch</button>
+      <button class="lang-btn" data-lang="es">Español</button>
+      <button class="lang-btn" data-lang="fr">Français</button>
+      <button class="lang-btn" data-lang="it">Italiano</button>
+    </nav>
+
+    <main class="card">
+      <!-- 日本語 -->
+      <article class="policy-section" data-lang="ja" lang="ja">
+        <span class="badge">かきかき（iOS / Android）</span>
+        <h1>プライバシーポリシー</h1>
+        <p class="subtitle">本プライバシーポリシーは、アプリ「かきかき」（以下「本アプリ」）における利用者情報の取り扱いについて定めるものです。</p>
+
+        <h2>1. 個人情報の収集・送信について</h2>
+        <p>本アプリは、お子さまを含むすべての利用者のプライバシーを最大限に尊重し、<strong>氏名・メールアドレス・位置情報・端末識別子・広告ID（IDFA / AAID）・利用履歴などの個人情報を一切収集・外部送信しません</strong>。</p>
+        <ul>
+          <li>アカウント登録・ログイン機能はありません。</li>
+          <li>広告SDK、外部アナリティクスSDK、外部クラッシュ収集SDKは一切組み込んでいません。</li>
+        </ul>
+
+        <h2>2. 端末内に保存されるデータ</h2>
+        <p>本アプリで描いた絵、描画履歴、およびアプリ内の各種設定（ペンの種類、色、入力設定、画面の向き等）は、すべて<strong>利用者の端末ローカルストレージ内にのみ保存</strong>されます。これらのデータが開発者のサーバーや第三者へ送信されることはありません。</p>
+
+        <h2>3. 写真ライブラリへの保存・共有機能について</h2>
+        <p>保護者の操作により絵を端末へ保存または共有する際、OS標準の保存機能（iOSの写真ライブラリ「追加のみ」権限 / AndroidのMediaStore）およびOS標準の共有シートを使用します。本アプリが端末内の既存の写真やファイルを読み取ることはありません。</p>
+
+        <h2>4. アプリ内課金について</h2>
+        <p>本アプリは買い切り型のアプリ内課金（フル版解放）を提供しています。決済処理および購入履歴の管理はすべて Apple Inc.（App Store）または Google LLC（Google Play）によって行われ、開発者がクレジットカード番号などの決済情報を受け取ることはありません。</p>
+
+        <h2>5. 改定について</h2>
+        <p>本プライバシーポリシーの内容は、法令改正やアプリ機能の変更等に応じて改定されることがあります。重要な変更がある場合は本ページ上で公表します。</p>
+
+        <h2>6. 運営者・お問い合わせ</h2>
+        <p>本アプリおよび本ポリシーに関するお問い合わせは、以下のサポートフォームよりご連絡ください。</p>
+        <ul>
+          <li>運営者: <strong>飯酒盃 優太</strong></li>
+          <li>お問い合わせ窓口: <a href="https://forms.gle/qJGZ8uMJ7yxQtc4m8" target="_blank" rel="noopener noreferrer">サポートフォーム（Googleフォーム）</a></li>
+        </ul>
+        <p class="meta">制定日: 2026年12月19日 / 最終改定日: 2026年12月19日</p>
+      </article>
+
+      <!-- English -->
+      <article class="policy-section" data-lang="en" lang="en">
+        <span class="badge">draw-draw (iOS / Android)</span>
+        <h1>Privacy Policy</h1>
+        <p class="subtitle">This Privacy Policy describes how the app "draw-draw" (the "App") handles user information.</p>
+
+        <h2>1. No Collection or Transmission of Personal Information</h2>
+        <p>The App is designed with children's privacy in mind. <strong>The App does not collect, store on external servers, or transmit any personal information</strong>, including names, email addresses, location data, device identifiers, advertising IDs (IDFA / AAID), or usage analytics.</p>
+        <ul>
+          <li>No account registration or sign-in is required.</li>
+          <li>No third-party advertising SDKs, analytics SDKs, or tracking SDKs are included.</li>
+        </ul>
+
+        <h2>2. Data Stored Locally on Your Device</h2>
+        <p>All drawings, drawing history, and app preferences (brush type, color, input mode, screen orientation, etc.) are stored <strong>exclusively on your device's local storage</strong> and are never transmitted to the developer or any third party.</p>
+
+        <h2>3. Saving and Sharing Drawings</h2>
+        <p>When a parent chooses to save or share a drawing, the App uses the operating system's standard photo saving feature (iOS Photos "Add Only" permission / Android MediaStore) and standard system share sheet. The App never reads or accesses existing photos on your device.</p>
+
+        <h2>4. In-App Purchases</h2>
+        <p>The App offers a one-time non-consumable in-app purchase to unlock full features. All payment processing and purchase verification are handled directly by Apple Inc. (App Store) or Google LLC (Google Play). The developer never receives or stores payment or credit card information.</p>
+
+        <h2>5. Changes to This Policy</h2>
+        <p>This Privacy Policy may be updated from time to time due to legal changes or app updates. Any updates will be posted on this page.</p>
+
+        <h2>6. Developer &amp; Contact</h2>
+        <p>If you have any questions about this App or Privacy Policy, please contact us via the support form below:</p>
+        <ul>
+          <li>Developer: <strong>Yuta Isahai</strong></li>
+          <li>Contact: <a href="https://forms.gle/qJGZ8uMJ7yxQtc4m8" target="_blank" rel="noopener noreferrer">Support Form (Google Forms)</a></li>
+        </ul>
+        <p class="meta">Effective Date: December 19, 2026 / Last Updated: December 19, 2026</p>
+      </article>
+
+      <!-- 繁體中文 -->
+      <article class="policy-section" data-lang="zh-Hant" lang="zh-Hant">
+        <span class="badge">draw-draw (iOS / Android)</span>
+        <h1>隱私權政策</h1>
+        <p class="subtitle">本隱私權政策說明應用程式「draw-draw」（以下稱「本應用程式」）對使用者資訊的處理方式。</p>
+
+        <h2>1. 不收集、不傳輸任何個人資訊</h2>
+        <p>本應用程式高度重視兒童及所有使用者的隱私權，<strong>不會收集、儲存於外部伺服器或傳送任何個人資訊</strong>（包含姓名、電子郵件、位置資訊、裝置識別碼、廣告識別碼 IDFA / AAID 或使用行為分析資料）。</p>
+        <ul>
+          <li>無需註冊帳號或登入。</li>
+          <li>不包含任何第三方廣告 SDK、分析 SDK 或追蹤 SDK。</li>
+        </ul>
+
+        <h2>2. 儲存於本機裝置的資料</h2>
+        <p>您所繪製的作品、繪畫歷史紀錄及各項應用程式設定（畫筆種類、顏色、輸入方式、螢幕方向等），皆<strong>僅儲存在您裝置的本機空間中</strong>，絕不會傳送給開發者或任何第三方。</p>
+
+        <h2>3. 圖片儲存與分享功能</h2>
+        <p>當家長主動執行儲存或分享作品時，本應用程式僅使用作業系統標準儲存功能（iOS「僅加入照片」權限 / Android MediaStore）及系統標準分享介面，絕不會讀取裝置中既有的照片或檔案。</p>
+
+        <h2>4. 應用程式內購買</h2>
+        <p>本應用程式提供一次性買斷的應用程式內購買（完整版解鎖）。所有付款流程與購買紀錄皆由 Apple Inc.（App Store）或 Google LLC（Google Play）直接處理，開發者不會取得任何付款或信用卡資訊。</p>
+
+        <h2>5. 政策修訂</h2>
+        <p>本隱私權政策可能因應法令變更或功能更新而修訂，修訂後的內容將公佈於本頁面。</p>
+
+        <h2>6. 開發者與聯絡方式</h2>
+        <ul>
+          <li>開發者：<strong>Yuta Isahai</strong></li>
+          <li>聯絡窗口：<a href="https://forms.gle/qJGZ8uMJ7yxQtc4m8" target="_blank" rel="noopener noreferrer">支援表單（Google 表單）</a></li>
+        </ul>
+        <p class="meta">制定日期：2026年12月19日 / 最後更新日期：2026年12月19日</p>
+      </article>
+
+      <!-- 한국어 -->
+      <article class="policy-section" data-lang="ko" lang="ko">
+        <span class="badge">draw-draw (iOS / Android)</span>
+        <h1>개인정보 처리방침</h1>
+        <p class="subtitle">본 개인정보 처리방침은 앱 "draw-draw"(이하 "본 앱")의 사용자 정보 처리 기준을 설명합니다.</p>
+
+        <h2>1. 개인정보를 수집 및 전송하지 않습니다</h2>
+        <p>본 앱은 어린이를 포함한 모든 사용자의 개인정보 보호를 최우선으로 하며, <strong>이름, 이메일, 위치 정보, 기기 식별자, 광고 ID(IDFA / AAID), 이용 기록 등 어떠한 개인정보도 수집하거나 외부로 전송하지 않습니다</strong>.</p>
+        <ul>
+          <li>회원가입 및 로그인 기능이 없습니다.</li>
+          <li>외부 광고 SDK, 분석 SDK 및 추적 SDK를 일체 포함하지 않습니다.</li>
+        </ul>
+
+        <h2>2. 기기 내부에 저장되는 데이터</h2>
+        <p>그린 그림, 그림 기록, 앱 설정(브러시 종류, 색상, 입력 방식, 화면 방향 등)은 모두 <strong>사용자의 기기 로컬 저장소에만 저장</strong>되며, 개발자 서버나 제3자에게 전송되지 않습니다.</p>
+
+        <h2>3. 사진 저장 및 공유 기능</h2>
+        <p>보호자가 그림을 저장하거나 공유할 때 OS 표준 기능(iOS 사진 '추가 전용' 권한 / Android MediaStore) 및 시스템 공유 시트만 사용합니다. 본 앱은 기기에 이미 저장된 사진을 읽지 않습니다.</p>
+
+        <h2>4. 인앱 결제</h2>
+        <p>본 앱은 1회 구매(영구 소장) 방식의 인앱 결제를 제공합니다. 결제 처리 및 구매 확인은 모두 Apple Inc.(App Store) 또는 Google LLC(Google Play)에서 처리되며, 개발자는 결제 정보를 수집하거나 보관하지 않습니다.</p>
+
+        <h2>5. 방침의 변경</h2>
+        <p>본 개인정보 처리방침은 법령 변경이나 앱 업데이트에 따라 개정될 수 있으며, 변경 시 본 페이지에 게시합니다.</p>
+
+        <h2>6. 개발자 및 문의</h2>
+        <ul>
+          <li>개발자: <strong>Yuta Isahai</strong></li>
+          <li>문의처: <a href="https://forms.gle/qJGZ8uMJ7yxQtc4m8" target="_blank" rel="noopener noreferrer">고객 지원 양식(Google Forms)</a></li>
+        </ul>
+        <p class="meta">시행일: 2026년 12월 19일 / 최종 수정일: 2026년 12월 19일</p>
+      </article>
+
+      <!-- Deutsch -->
+      <article class="policy-section" data-lang="de" lang="de">
+        <span class="badge">draw-draw (iOS / Android)</span>
+        <h1>Datenschutzerklärung</h1>
+        <p class="subtitle">Diese Datenschutzerklärung beschreibt den Umgang mit Nutzerdaten in der App „draw-draw“ (die „App“).</p>
+
+        <h2>1. Keine Erhebung oder Übermittlung personenbezogener Daten</h2>
+        <p>Die App wurde speziell für Kinder entwickelt. <strong>Die App erhebt, speichert auf externen Servern oder übermittelt keinerlei personenbezogene Daten</strong> (wie Name, E-Mail-Adresse, Standort, Gerätekennungen, Werbe-IDs wie IDFA/AAID oder Nutzungsstatistiken).</p>
+        <ul>
+          <li>Es ist kein Benutzerkonto und keine Anmeldung erforderlich.</li>
+          <li>Es sind keine Werbe-, Analyse- oder Tracking-SDKs von Drittanbietern integriert.</li>
+        </ul>
+
+        <h2>2. Lokal gespeicherte Daten</h2>
+        <p>Alle Zeichnungen, der Zeichenverlauf und die App-Einstellungen (Pinseltyp, Farbe, Eingabemodus, Bildschirmausrichtung usw.) werden <strong>ausschließlich lokal auf Ihrem Gerät gespeichert</strong> und niemals an den Entwickler oder Dritte übertragen.</p>
+
+        <h2>3. Speichern und Teilen von Zeichnungen</h2>
+        <p>Wenn Eltern Zeichnungen speichern oder teilen, nutzt die App ausschließlich die Standardfunktionen des Betriebssystems (iOS-Berechtigung „Nur Fotos hinzufügen“ / Android MediaStore sowie das System-Teilen-Menü). Die App liest niemals vorhandene Fotos auf Ihrem Gerät aus.</p>
+
+        <h2>4. In-App-Käufe</h2>
+        <p>Die App bietet einen einmaligen In-App-Kauf zum Freischalten der Vollversion. Die gesamte Zahlungsabwicklung erfolgt direkt über Apple Inc. (App Store) oder Google LLC (Google Play). Der Entwickler erhält keinerlei Zahlungs- oder Kreditkartendaten.</p>
+
+        <h2>5. Änderungen dieser Datenschutzerklärung</h2>
+        <p>Diese Datenschutzerklärung kann bei rechtlichen Änderungen oder App-Updates angepasst werden. Aktualisierungen werden auf dieser Seite veröffentlicht.</p>
+
+        <h2>6. Entwickler &amp; Kontakt</h2>
+        <ul>
+          <li>Entwickler: <strong>Yuta Isahai</strong></li>
+          <li>Kontakt: <a href="https://forms.gle/qJGZ8uMJ7yxQtc4m8" target="_blank" rel="noopener noreferrer">Support-Formular (Google Forms)</a></li>
+        </ul>
+        <p class="meta">Gültig ab: 19. Dezember 2026 / Zuletzt aktualisiert: 19. Dezember 2026</p>
+      </article>
+
+      <!-- Español -->
+      <article class="policy-section" data-lang="es" lang="es">
+        <span class="badge">draw-draw (iOS / Android)</span>
+        <h1>Política de Privacidad</h1>
+        <p class="subtitle">Esta Política de Privacidad describe cómo la aplicación "draw-draw" (la "App") trata la información de los usuarios.</p>
+
+        <h2>1. No recopilamos ni transmitimos datos personales</h2>
+        <p>La App está diseñada protegiendo la privacidad infantil. <strong>La App no recopila, almacena en servidores externos ni transmite ningún dato personal</strong>, incluyendo nombre, correo electrónico, ubicación, identificadores de dispositivo, ID de publicidad (IDFA / AAID) ni analíticas de uso.</p>
+        <ul>
+          <li>No requiere registro de cuenta ni inicio de sesión.</li>
+          <li>No incluye SDKs de publicidad, analítica ni seguimiento de terceros.</li>
+        </ul>
+
+        <h2>2. Datos almacenados localmente en el dispositivo</h2>
+        <p>Todos los dibujos, el historial y los ajustes (tipo de pincel, color, modo de entrada, orientación de pantalla, etc.) se guardan <strong>únicamente en el almacenamiento local de tu dispositivo</strong> y nunca se envían al desarrollador ni a terceros.</p>
+
+        <h2>3. Guardar y compartir dibujos</h2>
+        <p>Cuando un adulto guarda o comparte un dibujo, la App utiliza únicamente las funciones estándar del sistema operativo (permiso «Solo añadir fotos» en iOS / Android MediaStore y el menú nativo de compartir). La App nunca lee tus fotos existentes.</p>
+
+        <h2>4. Compras dentro de la aplicación</h2>
+        <p>La App ofrece una compra única (no consumible) para desbloquear la versión completa. Todo el procesamiento de pagos es gestionado directamente por Apple Inc. (App Store) o Google LLC (Google Play). El desarrollador nunca accede a datos bancarios ni de tarjetas.</p>
+
+        <h2>5. Cambios en esta política</h2>
+        <p>Esta Política de Privacidad puede actualizarse por cambios legales o mejoras de la App. Cualquier actualización se publicará en esta página.</p>
+
+        <h2>6. Desarrollador y contacto</h2>
+        <ul>
+          <li>Desarrollador: <strong>Yuta Isahai</strong></li>
+          <li>Contacto: <a href="https://forms.gle/qJGZ8uMJ7yxQtc4m8" target="_blank" rel="noopener noreferrer">Formulario de soporte (Google Forms)</a></li>
+        </ul>
+        <p class="meta">Fecha de vigencia: 19 de diciembre de 2026 / Última actualización: 19 de diciembre de 2026</p>
+      </article>
+
+      <!-- Français -->
+      <article class="policy-section" data-lang="fr" lang="fr">
+        <span class="badge">draw-draw (iOS / Android)</span>
+        <h1>Politique de confidentialité</h1>
+        <p class="subtitle">La présente Politique de confidentialité décrit la gestion des informations par l'application « draw-draw » (l'« Application »).</p>
+
+        <h2>1. Aucune collecte ni transmission de données personnelles</h2>
+        <p>L'Application respecte strictement la vie privée des enfants. <strong>L'Application ne collecte, ne stocke sur aucun serveur externe et ne transmet aucune donnée personnelle</strong> (nom, adresse e-mail, localisation, identifiant d'appareil, identifiant publicitaire IDFA/AAID ou statistiques d'utilisation).</p>
+        <ul>
+          <li>Aucune création de compte ni connexion n'est requise.</li>
+          <li>Aucun SDK publicitaire, analytique ou de suivi tiers n'est intégré.</li>
+        </ul>
+
+        <h2>2. Données enregistrées localement sur l'appareil</h2>
+        <p>Tous les dessins, l'historique et les réglages (type de pinceau, couleur, mode de saisie, orientation de l'écran, etc.) sont enregistrés <strong>uniquement sur le stockage local de votre appareil</strong> et ne sont jamais envoyés au développeur ni à des tiers.</p>
+
+        <h2>3. Enregistrement et partage des dessins</h2>
+        <p>Lorsqu'un parent enregistre ou partage un dessin, l'Application utilise uniquement les fonctions natives du système (autorisation « Ajouter uniquement aux photos » sur iOS / Android MediaStore et feuille de partage système). L'Application ne lit jamais vos photos existantes.</p>
+
+        <h2>4. Achats intégrés</h2>
+        <p>L'Application propose un achat intégré unique (déblocage de la version complète). Tous les paiements sont traités directement par Apple Inc. (App Store) ou Google LLC (Google Play). Le développeur ne reçoit jamais vos informations bancaires.</p>
+
+        <h2>5. Modifications de la politique</h2>
+        <p>Cette Politique de confidentialité peut être mise à jour en cas d'évolution légale ou fonctionnelle. Toute modification sera publiée sur cette page.</p>
+
+        <h2>6. Développeur et contact</h2>
+        <ul>
+          <li>Développeur : <strong>Yuta Isahai</strong></li>
+          <li>Contact : <a href="https://forms.gle/qJGZ8uMJ7yxQtc4m8" target="_blank" rel="noopener noreferrer">Formulaire d'assistance (Google Forms)</a></li>
+        </ul>
+        <p class="meta">Date d'entrée en vigueur : 19 décembre 2026 / Dernière mise à jour : 19 décembre 2026</p>
+      </article>
+
+      <!-- Italiano -->
+      <article class="policy-section" data-lang="it" lang="it">
+        <span class="badge">draw-draw (iOS / Android)</span>
+        <h1>Informativa sulla privacy</h1>
+        <p class="subtitle">La presente Informativa sulla privacy descrive come l'app "draw-draw" (l'"App") gestisce le informazioni degli utenti.</p>
+
+        <h2>1. Nessuna raccolta o trasmissione di dati personali</h2>
+        <p>L'App è progettata per proteggere la privacy dei bambini. <strong>L'App non raccoglie, non salva su server esterni e non trasmette alcun dato personale</strong>, inclusi nome, email, posizione, identificativi del dispositivo, ID pubblicitari (IDFA / AAID) o dati di analisi.</p>
+        <ul>
+          <li>Non è richiesta alcuna registrazione o accesso.</li>
+          <li>Non sono integrati SDK pubblicitari, di analisi o di tracciamento di terze parti.</li>
+        </ul>
+
+        <h2>2. Dati salvati localmente sul dispositivo</h2>
+        <p>Tutti i disegni, la cronologia e le impostazioni (tipo di pennello, colore, modalità di input, orientamento dello schermo, ecc.) sono salvati <strong>esclusivamente nella memoria locale del dispositivo</strong> e non vengono mai inviati allo sviluppatore o a terzi.</p>
+
+        <h2>3. Salvataggio e condivisione dei disegni</h2>
+        <p>Quando un genitore sceglie di salvare o condividere un disegno, l'App utilizza solo le funzioni standard del sistema operativo (autorizzazione iOS "Solo aggiunta foto" / Android MediaStore e pannello di condivisione nativo). L'App non legge mai le foto già presenti sul dispositivo.</p>
+
+        <h2>4. Acquisti in-app</h2>
+        <p>L'App offre un acquisto in-app una tantum per sbloccare la versione completa. Tutti i pagamenti sono gestiti direttamente da Apple Inc. (App Store) o Google LLC (Google Play). Lo sviluppatore non riceve mai dati di pagamento o della carta.</p>
+
+        <h2>5. Modifiche alla presente informativa</h2>
+        <p>La presente Informativa sulla privacy può essere aggiornata in base a modifiche normative o aggiornamenti dell'App. Eventuali aggiornamenti saranno pubblicati su questa pagina.</p>
+
+        <h2>6. Sviluppatore e contatti</h2>
+        <ul>
+          <li>Sviluppatore: <strong>Yuta Isahai</strong></li>
+          <li>Contatti: <a href="https://forms.gle/qJGZ8uMJ7yxQtc4m8" target="_blank" rel="noopener noreferrer">Modulo di supporto (Google Forms)</a></li>
+        </ul>
+        <p class="meta">Data di entrata in vigore: 19 dicembre 2026 / Ultimo aggiornamento: 19 dicembre 2026</p>
+      </article>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const supported = ["ja", "en", "zh-Hant", "ko", "de", "es", "fr", "it"];
+
+      function resolveLang(raw) {
+        if (!raw) return null;
+        const lower = raw.toLowerCase();
+        if (lower.startsWith("ja")) return "ja";
+        if (lower.startsWith("zh")) return "zh-Hant";
+        if (lower.startsWith("ko")) return "ko";
+        if (lower.startsWith("de")) return "de";
+        if (lower.startsWith("es")) return "es";
+        if (lower.startsWith("fr")) return "fr";
+        if (lower.startsWith("it")) return "it";
+        if (lower.startsWith("en")) return "en";
+        return null;
+      }
+
+      function setLang(lang, updateUrl) {
+        const target = supported.includes(lang) ? lang : "en";
+        document.documentElement.lang = target;
+        document.querySelectorAll(".policy-section").forEach(function (el) {
+          el.classList.toggle("active", el.getAttribute("data-lang") === target);
+        });
+        document.querySelectorAll(".lang-btn").forEach(function (btn) {
+          btn.classList.toggle("active", btn.getAttribute("data-lang") === target);
+        });
+        if (updateUrl && window.history && window.history.replaceState) {
+          const url = new URL(window.location.href);
+          url.searchParams.set("lang", target);
+          window.history.replaceState({}, "", url.toString());
+        }
+      }
+
+      const params = new URLSearchParams(window.location.search);
+      const queryLang = resolveLang(params.get("lang"));
+      const navLang = resolveLang(navigator.language || (navigator.languages && navigator.languages[0]));
+      setLang(queryLang || navLang || "en", false);
+
+      document.querySelectorAll(".lang-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          setLang(btn.getAttribute("data-lang"), true);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
